@@ -22,7 +22,7 @@ public class StaticNestedDemo {
     }
 }
 
-    class Outer {
+class Outer {
 
         int x = 10;
         static int y = 20;
